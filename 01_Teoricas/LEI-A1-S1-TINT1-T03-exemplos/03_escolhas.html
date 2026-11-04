@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escolhas</title>
+</head>
+<body>
+  <form>
+    <fieldset>
+      <legend>Turno</legend>
+      <label><input type="radio" name="turno" value="dia" checked> Diurno</label>
+      <label><input type="radio" name="turno" value="noite"> Pós-laboral</label>
+    </fieldset>
+    <fieldset>
+      <legend>Interesses</legend>
+      <label><input type="checkbox" name="interesse" value="web"> Web</label>
+      <label><input type="checkbox" name="interesse" value="ia"> IA</label>
+      <label><input type="checkbox" name="interesse" value="seg"> Segurança</label>
+    </fieldset>
+    <p>
+      <label for="msg">Mensagem</label><br>
+      <textarea id="msg" name="msg" rows="3" cols="30"></textarea>
+    </p>
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpar</button>
+  </form>
+</body>
+</html>

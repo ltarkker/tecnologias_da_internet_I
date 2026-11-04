@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box model</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #eaf4fb; }
+    .cartao {
+      width: 300px;
+      padding: 20px;
+      border: 4px solid #1671b9;
+      margin: 30px;
+      background-color: #ffffff;
+    }
+    .cartao.bb { box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <div class="cartao">content-box: ocupa 348 px de largura.</div>
+  <div class="cartao bb">border-box: ocupa 300 px de largura.</div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f6f9;
+  color: #1f2937;
+}
+
+h1 {
+  color: #0b3c5d;
+}
+
+.destaque {
+  background-color: #fff4e0;
+}
+
+#aviso {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+nav a {
+  color: #1671b9;
+}
+
+nav a:hover {
+  text-decoration: none;
+}
