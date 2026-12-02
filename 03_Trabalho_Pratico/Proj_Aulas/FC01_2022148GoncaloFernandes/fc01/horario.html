@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horário · Clube de Programação</title>
+    <style>
+        table, th, td { border: 1px solid #999; border-collapse: collapse; padding: 6px 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Horário</h1>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="regras.html">Regras</a></li>
+                <li><a href="horario.html">Horário</a></li>
+                <li><a href="multimedia.html">Multimédia</a></li>
+                <li><a href="paginas/galeria.html">Galeria</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Horário semanal</h2>
+            <table>
+                <caption>Horário semanal do clube</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Hora</th>
+                        <th scope="col">Terça</th>
+                        <th scope="col">Quinta</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">18h00</th>
+                        <td rowspan="2">Desafio Python</td>
+                        <td>Workshop HTML</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">18h30</th>
+                        <td>Workshop CSS</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">19h00</th>
+                        <td colspan="2">Intervalo</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">19h15</th>
+                        <td>Revisão de código</td>
+                        <td>Preparação do hackathon</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Inscritos</h2>
+            <table>
+                <caption>Inscritos no clube por curso</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Curso</th>
+                        <th scope="col">1.º ano</th>
+                        <th scope="col">2.º ano</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">LEI</th>
+                        <td>7</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">CTeSP DS</th>
+                        <td>4</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total</th>
+                        <td>11</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Total geral</th>
+                        <td colspan="2">16</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>Resultados</h2>
+            <table>
+                <caption>Resultados do desafio de outubro</caption>
+                <thead>
+                    <tr>
+                        <th scope="col" rowspan="2">Equipa</th>
+                        <th scope="colgroup" colspan="2">Problemas resolvidos</th>
+                        <th scope="col" rowspan="2">Pontos</th>
+                    </tr>
+                    <tr>
+                        <th scope="col">Fáceis</th>
+                        <th scope="col">Difíceis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Bits</th>
+                        <td>3</td>
+                        <td>1</td>
+                        <td>50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Bytes</th>
+                        <td>2</td>
+                        <td>2</td>
+                        <td>60</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Pixels</th>
+                        <td>3</td>
+                        <td>0</td>
+                        <td>30</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="3">Equipa vencedora</th>
+                        <td>Bytes</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <p><a href="index.html">Voltar ao início</a></p>
+    </main>
+
+    <footer>
+        <p><small>&copy; 2026 Clube de Programação · TINT1</small></p>
+    </footer>
+</body>
+</html>
